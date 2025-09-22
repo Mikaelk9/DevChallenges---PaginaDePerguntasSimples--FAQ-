@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+
+  <link rel="icon" href="resources/favicon.ico" type="image/x-icon" sizes="96x96" />
+
+  <title> FAQ | devChallenges.io</title>
+
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      font-weight: 400;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-items: center;
+    }
+
+    .span{
+      color: #4E80EE;
+    }
+
+    .section{
+      background-color: #F8FAFC;
+    }
+    section{
+      padding: 5rem 2rem 1rem 2rem;
+    }
+
+    section h2{
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    .fisrt-div h1 {
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      font-size: 2.25rem;
+      margin: 4rem 2rem 1rem 2rem;
+    }
+
+    .fisrt-div p {
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      margin: 0 2rem 4rem 2rem;
+    }
+
+    .first_div_section{
+      border-bottom: 1px solid #D2D5DA;
+      padding-bottom: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .first_div_section h2{
+      padding-bottom: 1.5rem;
+    }
+
+    .list_ol{
+      padding: 2rem 1.5rem 0.8rem 1.5rem;
+     
+    }
+    .list_ol li{
+      margin-bottom: 1rem;
+       line-height: 1.6rem;
+      
+    }
+    .second_div_section{
+      padding-bottom: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .second_div_section h2{
+      padding-bottom: 1.5rem;
+    }
+
+    .list_ul{
+      padding: 2rem 1.5rem 0.8rem 1.5rem;
+     
+    }
+    .list_ul li{
+      margin-bottom: 1rem;
+       line-height: 1.6rem;
+      
+    }
+    .list_ul span{
+      font-weight: bold;
+    }
+    .text_center {
+      text-align: center;
+    }
+
+    .author-info {
+      font-size: 14px;
+      text-align: center;
+      margin-top: 16px;
+      color: rgb(55, 65, 81);
+      padding: 0.5rem;
+    }
+
+    .author-info a {
+      text-decoration: none;
+     
+    }
+
+    @media screen and (min-width: 640px) and (max-width: 1024px){
+      section{
+      padding: 5rem 11rem 1rem 11rem;
+    }
+    }
+    @media screen and (min-width: 1280px){
+      section{
+      padding: 5rem 20rem 1rem 20rem;
+    }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="fisrt-div text_center">
+
+    <h1>Frequently Asked Questions </h1>
+
+    <p>Browse through the most frequently asked questions</p>
+
+  </div>
+
+  <div class="section">
+    <section>
+
+    <div class="first_div_section">
+      <h2>
+        How can I track my order?
+      </h2>
+
+      <p>
+        You can track your order using the following steps:
+      </p>
+
+      <div class="list_ol">
+        <ol>
+          <li>Go to the Order <span class="span">Tracking page</span>.</li>
+          <li>Enter your order number and email address.</li>
+          <li>Click on the Track Order button to view the current status of your shipment.</li>
+        </ol>
+      </div>
+
+      <p>
+        If you encounter any issues, please visit our <span class="span">Help Center</span>.
+      </p>
+
+
+    </div>
+
+    <div class="second_div_section">
+      <h2>What is your return policy?</h2>
+
+      <p>
+        We offer a 30-day return policy on most items. Here are some key points:
+      </p>
+      <div class="list_ul">
+        <ul>
+        <li><span>Items must be in original condition:</span> Unworn, unused, and unwashed.</li>
+        <li><span>Include original packaging and tags:</span> All items should be returned with their original packaging and tags.
+        </li>
+        <li><span>Proof of purchase:</span> A receipt or proof of purchase is required.</li>
+      </ul>
+      </div>
+      
+
+      <p>
+        For more detailed information, read our full <span class="span">Return Policy</span>.
+      </p>
+
+    </div>
+
+  </section>
+  </div>
+
+  
+
+
+  <div class="author-info">
+    Coded by <a target="_blank" href="https://portfolio-brown-eta-66.vercel.app">Mikael</a> | Challenge by
+    <a href="https://www.devchallenges.io?ref=challenge" target="_blank">devChallenges.io</a>.
+  </div>
+</body>
+
+</html>
